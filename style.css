@@ -48,4 +48,8 @@ li.done span { text-decoration: line-through; color: #aaa; }
 li input[type="checkbox"] { width: 18px; height: 18px; cursor: pointer; }
 .delete { background: #ff5c5c; color: #fff; padding: 6px 10px; }
 .delete:hover { background: #e04444; }
-.remaining { margin: 16px 0 0; text-align: right; color: #666; font-size: 14px; }
+.footer { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+.remaining { margin: 0; color: #666; font-size: 14px; }
+.copy { background: #e8ecf3; color: #333; padding: 6px 12px; }
+.copy:hover:not(:disabled) { background: #d6dce8; }
+.copy:disabled { opacity: 0.5; cursor: not-allowed; }
